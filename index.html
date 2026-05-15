@@ -27,7 +27,7 @@
       <span class="logo-sub">PARENTING</span>
     </a>
     <nav class="nav-right" aria-label="Secondary">
-      <a href="#about">Your group</a>
+      <a href="#group">Your group</a>
       <a href="#about">About</a>
     </nav>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
@@ -120,6 +120,34 @@
   </div>
 </section>
 
+<!-- ============================================ YOUR GROUP DIRECTORY -->
+<section class="group-section" id="group">
+  <div class="group-inner">
+    <div class="group-head">
+      <span class="eyebrow">Your group</span>
+      <h2>The Session 1 Moms.</h2>
+      <p class="group-sub">Text someone when the days are long. We're all in it together.</p>
+    </div>
+
+    <article class="leader-card" id="group-leader">
+      <div class="leader-avatar" aria-hidden="true"></div>
+      <div class="leader-body">
+        <span class="leader-role"></span>
+        <h3 class="leader-name"></h3>
+        <p class="leader-creds"></p>
+        <div class="leader-contact">
+          <a class="leader-phone" href="#"></a>
+          <a class="leader-email" href="#"></a>
+        </div>
+      </div>
+    </article>
+
+    <div class="moms-grid" id="moms-grid"></div>
+
+    <p class="group-note">These details are private to the cohort. Out of respect for everyone, please don't share this page outside the group.</p>
+  </div>
+</section>
+
 <!-- ============================================ ABOUT THE GROUP -->
 <section class="about" id="about">
   <div class="about-inner">
@@ -155,6 +183,17 @@
     <div class="card-foot">
       <a class="card-open" target="_blank" rel="noopener">Open</a>
       <span class="card-age"></span>
+    </div>
+  </article>
+</template>
+
+<template id="mom-tpl">
+  <article class="mom-card">
+    <div class="mom-avatar" aria-hidden="true"></div>
+    <div class="mom-body">
+      <h4 class="mom-name"></h4>
+      <p class="mom-baby"></p>
+      <a class="mom-phone" href="#"></a>
     </div>
   </article>
 </template>

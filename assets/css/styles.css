@@ -716,6 +716,197 @@ p { margin: 0 0 1em; }
   letter-spacing: 0;
 }
 
+/* ============ GROUP DIRECTORY ============ */
+.group-section {
+  background: var(--gray);
+  padding: 96px 28px;
+}
+.group-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+.group-head {
+  text-align: center;
+  margin-bottom: 44px;
+}
+.group-head h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 400;
+  margin: 8px 0 12px;
+}
+.group-sub {
+  font-size: 16px;
+  color: var(--ink-soft);
+}
+
+/* Featured leader card */
+.leader-card {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  background: var(--navy);
+  color: var(--cream);
+  padding: 28px 32px;
+  border-radius: var(--r-lg);
+  margin-bottom: 28px;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.leader-avatar {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--cream);
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.leader-body { flex: 1; min-width: 0; }
+.leader-role {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--terra);
+  margin-bottom: 6px;
+}
+.leader-name {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--cream);
+  margin: 0 0 2px;
+}
+.leader-creds {
+  font-size: 13px;
+  color: rgba(234,224,204,0.7);
+  margin: 0 0 14px;
+  font-style: italic;
+  font-family: var(--font-serif);
+}
+.leader-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: center;
+}
+.leader-phone, .leader-email {
+  font-size: 14px;
+  color: var(--cream);
+  text-decoration: none;
+  padding: 4px 0;
+}
+.leader-phone::before {
+  content: "";
+  display: inline-block;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--terra);
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.leader-email::before {
+  content: "";
+  display: inline-block;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--cream);
+  opacity: 0.5;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.leader-phone:hover, .leader-email:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--terra);
+}
+
+/* Moms grid */
+.moms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+.mom-card {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  background: var(--white);
+  border: 0.5px solid var(--border-soft);
+  border-radius: var(--r-md);
+  padding: 16px 18px;
+  transition: border-color .15s, transform .15s;
+}
+.mom-card:hover {
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+.mom-avatar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--cream);
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 500;
+}
+.mom-card:nth-child(3n) .mom-avatar { background: var(--sage); color: var(--white); }
+.mom-card:nth-child(3n+1) .mom-avatar { background: var(--cream); color: var(--navy); }
+.mom-card:nth-child(3n+2) .mom-avatar { background: rgba(212,151,117,0.25); color: var(--terra-deep); }
+
+.mom-body { flex: 1; min-width: 0; }
+.mom-name {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 2px;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mom-baby {
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+.mom-phone {
+  font-size: 13px;
+  color: var(--terra-deep);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.mom-phone:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.group-note {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--ink-soft);
+  font-style: italic;
+  font-family: var(--font-serif);
+}
+
+@media (max-width: 600px) {
+  .leader-card { flex-direction: column; text-align: center; padding: 26px 22px; }
+  .leader-contact { justify-content: center; }
+}
+
 /* ============ ABOUT ============ */
 .about {
   background: var(--white);

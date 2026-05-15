@@ -124,6 +124,51 @@
   fillPillar('feeding');
   fillPillar('couple');
 
+  // ---------- Group directory (home page only) ----------
+  function initials(name) {
+    return name
+      .split(/\s+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map(w => w[0].toUpperCase())
+      .join('');
+  }
+  function telHref(n) {
+    return 'tel:' + (n || '').replace(/[^0-9+]/g, '');
+  }
+
+  const group = data.group;
+  if (group && document.getElementById('group-leader')) {
+    const L = group.leader;
+    const card = document.getElementById('group-leader');
+    card.querySelector('.leader-avatar').textContent = initials(L.name);
+    card.querySelector('.leader-role').textContent = L.role || 'Group leader';
+    card.querySelector('.leader-name').textContent = L.name;
+    card.querySelector('.leader-creds').textContent = L.credentials || '';
+    const phone = card.querySelector('.leader-phone');
+    if (L.phone) { phone.textContent = L.phone; phone.href = telHref(L.phone); }
+    else { phone.remove(); }
+    const email = card.querySelector('.leader-email');
+    if (L.email) { email.textContent = L.email; email.href = 'mailto:' + L.email; }
+    else { email.remove(); }
+  }
+
+  const momTpl = document.getElementById('mom-tpl');
+  const momsGrid = document.getElementById('moms-grid');
+  if (group && momTpl && momsGrid && Array.isArray(group.moms)) {
+    group.moms.forEach(m => {
+      const node = momTpl.content.cloneNode(true);
+      node.querySelector('.mom-avatar').textContent = initials(m.momName);
+      node.querySelector('.mom-name').textContent = m.momName;
+      const babyLine = m.babyName + (m.babyAgeMonths ? ` · ${m.babyAgeMonths} mo` : '');
+      node.querySelector('.mom-baby').textContent = babyLine;
+      const phone = node.querySelector('.mom-phone');
+      phone.textContent = m.phone;
+      phone.href = telHref(m.phone);
+      momsGrid.appendChild(node);
+    });
+  }
+
   // ===================================================
   //  SEARCH
   // ===================================================

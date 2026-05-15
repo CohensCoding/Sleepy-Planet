@@ -1,12 +1,33 @@
 // Data source for the Sleepy Planet Resource Library.
 // Edit this file to add, remove, or change resources. Same syntax as JSON,
-// just with `window.SP_DATA = ` at the top so the site can load it directly
-// from disk (no server needed).
+// just with the wrapper at top/bottom so it works in BOTH the browser
+// (assigned to window.SP_DATA) and Node.js / Vercel functions (module.exports).
 
-window.SP_DATA = {
+var __SP_DATA__ = {
   "groupName": "1× Moms · Session 1",
-  "driveFolderUrl": "REPLACE_WITH_DRIVE_FOLDER_SHARE_URL",
-  "lastUpdated": "2026-05-14",
+  "driveFolderUrl": "https://drive.google.com/drive/u/0/folders/1kDr_BvETrrsWuIqsdKAToMjFL59KF5w7",
+  "lastUpdated": "2026-05-15",
+  "group": {
+    "leader": {
+      "name": "Rosie Hansen",
+      "credentials": "MS, MFT",
+      "role": "Your group leader · Sleepy Planet Parenting",
+      "phone": "310-555-0142",
+      "email": "rosie@sleepyplanet.com"
+    },
+    "moms": [
+      { "momName": "Olivia Park",       "babyName": "Theo",   "babyAgeMonths": 6, "phone": "310-555-0117" },
+      { "momName": "Maya Sullivan",     "babyName": "Ezra",   "babyAgeMonths": 4, "phone": "323-555-0184" },
+      { "momName": "Sophie Chen",       "babyName": "Lila",   "babyAgeMonths": 7, "phone": "310-555-0231" },
+      { "momName": "Aisha Rahman",      "babyName": "Kai",    "babyAgeMonths": 5, "phone": "213-555-0177" },
+      { "momName": "Jenna Reyes",       "babyName": "Asher",  "babyAgeMonths": 8, "phone": "424-555-0163" },
+      { "momName": "Priya Iyer",        "babyName": "Anika",  "babyAgeMonths": 6, "phone": "310-555-0289" },
+      { "momName": "Emma Whitfield",    "babyName": "Sloane", "babyAgeMonths": 4, "phone": "818-555-0145" },
+      { "momName": "Lila Okonkwo",      "babyName": "Wren",   "babyAgeMonths": 7, "phone": "323-555-0192" },
+      { "momName": "Hannah Goldstein",  "babyName": "Otto",   "babyAgeMonths": 5, "phone": "310-555-0220" },
+      { "momName": "Naomi Vega",        "babyName": "Zoe",    "babyAgeMonths": 8, "phone": "424-555-0108" }
+    ]
+  },
   "resources": [
     {
       "id": "sleep-04-environment",
@@ -333,3 +354,7 @@ window.SP_DATA = {
     }
   ]
 };
+
+// Make this file work in both the browser AND Node.js / Vercel functions.
+if (typeof window !== 'undefined') window.SP_DATA = __SP_DATA__;
+if (typeof module !== 'undefined' && module.exports) module.exports = __SP_DATA__;
