@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Couples — Sleepy Planet Resource Library</title>
+<meta name="description" content="Honest, research-backed reading on what happens to the couple relationship after baby.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Nunito:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body data-page="couples">
+
+<header class="nav" role="banner">
+  <div class="nav-inner">
+    <nav class="nav-left" aria-label="Primary">
+      <a href="sleep.html">Sleep</a>
+      <a href="eat.html">Eat</a>
+      <a href="play.html">Play</a>
+      <a href="couples.html" class="active">Couples</a>
+    </nav>
+    <a href="index.html" class="logo" aria-label="Home">
+      <span class="logo-mark">sleepy planet</span>
+      <span class="logo-sub">PARENTING</span>
+    </a>
+    <nav class="nav-right" aria-label="Secondary">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="subhero" id="top">
+  <div class="subhero-inner">
+    <a href="index.html" class="breadcrumb">← Back to library</a>
+    <span class="eyebrow">Pillar 04</span>
+    <h1 class="subhero-title">Couples</h1>
+    <p class="subhero-lede">Becoming parents changes the partnership in ways nobody warns you about. Everything below is on what helps — naming what's hard, getting unstuck, and finding your way back to each other.</p>
+
+    <div class="search-wrap search-wrap-sm" role="search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search" type="search" autocomplete="off" placeholder="Search the whole library…" aria-label="Search the library">
+      <button id="search-clear" class="search-clear" aria-label="Clear search" hidden>×</button>
+    </div>
+  </div>
+</section>
+
+<section class="results-section" id="results-section" hidden aria-live="polite">
+  <div class="results-inner">
+    <div class="results-head">
+      <h2 id="results-summary">Results</h2>
+      <button class="link-btn" id="results-close">Clear search ×</button>
+    </div>
+    <ul class="results-list" id="results-list"></ul>
+    <div class="results-empty" id="results-empty" hidden>
+      <p>Nothing matched that yet. Try a different phrasing, or browse the pages.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-page">
+  <div class="section-inner">
+    <div class="cards cards-feature" data-pillar="couple"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-mark">
+      <span class="logo-mark">sleepy planet</span>
+      <span class="logo-sub">PARENTING</span>
+    </div>
+    <p class="footer-meta">Private group library · 1× Moms Session 1 · Last updated <span id="last-updated">—</span></p>
+  </div>
+</footer>
+
+<template id="card-tpl">
+  <article class="card">
+    <div class="card-top">
+      <span class="card-type"></span>
+      <span class="card-meta"></span>
+    </div>
+    <h4 class="card-title"></h4>
+    <p class="card-desc"></p>
+    <div class="card-tags"></div>
+    <div class="card-foot">
+      <a class="card-open" target="_blank" rel="noopener">Open</a>
+      <span class="card-age"></span>
+    </div>
+  </article>
+</template>
+<template id="result-tpl">
+  <li class="result">
+    <div class="result-pillar"></div>
+    <div class="result-body">
+      <h4 class="result-title"></h4>
+      <p class="result-desc"></p>
+      <div class="result-foot">
+        <a class="result-open" target="_blank" rel="noopener">Open →</a>
+        <span class="result-meta"></span>
+      </div>
+    </div>
+  </li>
+</template>
+
+<script src="assets/data/resources.js"></script>
+<script src="assets/js/fuse.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

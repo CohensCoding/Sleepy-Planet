@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sleep — Sleepy Planet Resource Library</title>
+<meta name="description" content="The Sleepy Planet Dream Lab curriculum for babies 3–8 months — Visit Method, alternative methods, and bonus content.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Nunito:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body data-page="sleep">
+
+<!-- ============================================ NAV -->
+<header class="nav" role="banner">
+  <div class="nav-inner">
+    <nav class="nav-left" aria-label="Primary">
+      <a href="sleep.html" class="active">Sleep</a>
+      <a href="eat.html">Eat</a>
+      <a href="play.html">Play</a>
+      <a href="couples.html">Couples</a>
+    </nav>
+    <a href="index.html" class="logo" aria-label="Home">
+      <span class="logo-mark">sleepy planet</span>
+      <span class="logo-sub">PARENTING</span>
+    </a>
+    <nav class="nav-right" aria-label="Secondary">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================================ SUBPAGE HERO -->
+<section class="subhero" id="top">
+  <div class="subhero-inner">
+    <a href="index.html" class="breadcrumb">← Back to library</a>
+    <span class="eyebrow">Pillar 01</span>
+    <h1 class="subhero-title">Sleep</h1>
+    <p class="subhero-lede">If sleep is what's hard right now, this is where to start. Everything below covers bedtime, night wakings, naps, and the crying that comes with all of it. Browse top to bottom — or describe what's happening in the search.</p>
+
+    <div class="search-wrap search-wrap-sm" role="search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search" type="search" autocomplete="off" placeholder="Search the whole library…" aria-label="Search the library">
+      <button id="search-clear" class="search-clear" aria-label="Clear search" hidden>×</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ SEARCH RESULTS -->
+<section class="results-section" id="results-section" hidden aria-live="polite">
+  <div class="results-inner">
+    <div class="results-head">
+      <h2 id="results-summary">Results</h2>
+      <button class="link-btn" id="results-close">Clear search ×</button>
+    </div>
+    <ul class="results-list" id="results-list"></ul>
+    <div class="results-empty" id="results-empty" hidden>
+      <p>Nothing matched that yet. Try a different phrasing, or browse the pages.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ PAGE CONTENT -->
+<section class="section section-page">
+  <div class="section-inner">
+    <h3 class="track-head">Start here</h3>
+    <div class="cards" data-track="Dream Lab · intro"></div>
+
+    <h3 class="track-head">Main series</h3>
+    <div class="cards" data-track="Dream Lab · main series"></div>
+
+    <h3 class="track-head">Alternative methods <span class="track-sub">— gentler, slower, less crying</span></h3>
+    <div class="cards" data-track="Dream Lab · alternative methods"></div>
+
+    <h3 class="track-head">Bonus</h3>
+    <div class="cards" data-track="Dream Lab · bonus"></div>
+  </div>
+</section>
+
+<!-- ============================================ FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-mark">
+      <span class="logo-mark">sleepy planet</span>
+      <span class="logo-sub">PARENTING</span>
+    </div>
+    <p class="footer-meta">Private group library · 1× Moms Session 1 · Last updated <span id="last-updated">—</span></p>
+  </div>
+</footer>
+
+<template id="card-tpl">
+  <article class="card">
+    <div class="card-top">
+      <span class="card-type"></span>
+      <span class="card-meta"></span>
+    </div>
+    <h4 class="card-title"></h4>
+    <p class="card-desc"></p>
+    <div class="card-tags"></div>
+    <div class="card-foot">
+      <a class="card-open" target="_blank" rel="noopener">Open</a>
+      <span class="card-age"></span>
+    </div>
+  </article>
+</template>
+<template id="result-tpl">
+  <li class="result">
+    <div class="result-pillar"></div>
+    <div class="result-body">
+      <h4 class="result-title"></h4>
+      <p class="result-desc"></p>
+      <div class="result-foot">
+        <a class="result-open" target="_blank" rel="noopener">Open →</a>
+        <span class="result-meta"></span>
+      </div>
+    </div>
+  </li>
+</template>
+
+<script src="assets/data/resources.js"></script>
+<script src="assets/js/fuse.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

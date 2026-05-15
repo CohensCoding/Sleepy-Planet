@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Editor/OS noise
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+
+# Vercel
+.vercel/
+
+# Local env (so the GROQ key never gets committed)
+.env
+.env.local
+.env*.local

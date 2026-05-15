@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sleepy Planet Resource Library · Session 1 Moms</title>
+<meta name="description" content="A private resource library for Caroline's Sleepy Planet Parenting moms group. Search everything from sleep to colic to couple-relationship resources in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Nunito:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body data-page="home">
+
+<!-- ============================================ NAV -->
+<header class="nav" role="banner">
+  <div class="nav-inner">
+    <nav class="nav-left" aria-label="Primary">
+      <a href="sleep.html">Sleep</a>
+      <a href="eat.html">Eat</a>
+      <a href="play.html">Play</a>
+      <a href="couples.html">Couples</a>
+    </nav>
+    <a href="index.html" class="logo" aria-label="Home">
+      <span class="logo-mark">sleepy planet</span>
+      <span class="logo-sub">PARENTING</span>
+    </a>
+    <nav class="nav-right" aria-label="Secondary">
+      <a href="#about">Your group</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================================ HERO -->
+<section class="hero" id="top">
+  <div class="hero-deco" aria-hidden="true">
+    <svg viewBox="0 0 120 120" class="moon">
+      <path d="M75 20 A40 40 0 1 0 75 100 A30 30 0 1 1 75 20 Z" fill="#1F3550" opacity="0.08"/>
+    </svg>
+    <svg viewBox="0 0 60 60" class="star star-1" aria-hidden="true"><circle cx="30" cy="30" r="2" fill="#1F3550" opacity="0.25"/></svg>
+    <svg viewBox="0 0 60 60" class="star star-2" aria-hidden="true"><circle cx="30" cy="30" r="1.5" fill="#1F3550" opacity="0.25"/></svg>
+    <svg viewBox="0 0 60 60" class="star star-3" aria-hidden="true"><circle cx="30" cy="30" r="2.5" fill="#1F3550" opacity="0.2"/></svg>
+  </div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow-italic">Built specifically for the Session 1 Moms</p>
+    <h1 class="hero-title">Sleepy Planet Resource Library</h1>
+    <p class="hero-sub">Everything Jill, Jen, and the Sleepy Planet team shared with your group — searchable by what you're going through right now.</p>
+
+    <div class="search-wrap" role="search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search" type="search" autocomplete="off" placeholder="Try: it's 2am and my baby won't stop crying" aria-label="Search the library">
+      <button id="search-clear" class="search-clear" aria-label="Clear search" hidden>×</button>
+    </div>
+
+    <div class="suggestions" aria-label="Suggested searches">
+      <span class="sug-label">Or try:</span>
+      <button class="sug" data-q="baby won't sleep">baby won't sleep</button>
+      <button class="sug" data-q="naps">naps</button>
+      <button class="sug" data-q="colic">colic</button>
+      <button class="sug" data-q="2am">it's 2am</button>
+      <button class="sug" data-q="we fought about parenting">we fought</button>
+      <button class="sug" data-q="when will baby talk">when will baby talk</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ SEARCH RESULTS -->
+<section class="results-section" id="results-section" hidden aria-live="polite">
+  <div class="results-inner">
+    <div class="results-head">
+      <h2 id="results-summary">Results</h2>
+      <button class="link-btn" id="results-close">Clear search ×</button>
+    </div>
+    <ul class="results-list" id="results-list"></ul>
+    <div class="results-empty" id="results-empty" hidden>
+      <p>Nothing matched that yet. Try one of the suggestions above, or browse a section below.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ PILLAR OVERVIEW -->
+<section class="pillars" id="library">
+  <div class="pillars-head">
+    <span class="eyebrow">The library</span>
+    <h2>Four corners of your first months.</h2>
+    <p class="pillars-sub">Pick a section to browse — or use the search above if you know what you're looking for.</p>
+  </div>
+
+  <div class="pillars-grid">
+    <a href="sleep.html" class="pillar pillar-sleep">
+      <div class="pillar-eyebrow">Bedtime · night wakings · naps</div>
+      <h3>Sleep</h3>
+      <p>When the nights are hard. Step-by-step methods, gentler alternatives, and what to do when the crying feels endless.</p>
+      <span class="pillar-cta">Open Sleep →</span>
+    </a>
+    <a href="eat.html" class="pillar pillar-feeding">
+      <div class="pillar-eyebrow">Colic · reflux · gas · tongue ties</div>
+      <h3>Eat</h3>
+      <p>When feeds aren't working. The patterns behind the fussiness, what to try at home, and when to call in real help.</p>
+      <span class="pillar-cta">Open Eat →</span>
+    </a>
+    <a href="play.html" class="pillar pillar-play">
+      <div class="pillar-eyebrow">Language · milestones · development</div>
+      <h3>Play</h3>
+      <p>How your baby is growing. What to look for at each stage and how to support what comes next.</p>
+      <span class="pillar-cta">Open Play →</span>
+    </a>
+    <a href="couples.html" class="pillar pillar-couple">
+      <div class="pillar-eyebrow">Partnership · conflict · repair</div>
+      <h3>Couples</h3>
+      <p>The relationship that holds it all together. Honest reading on what becoming parents does to a partnership — and what helps.</p>
+      <span class="pillar-cta">Open Couples →</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============================================ ABOUT THE GROUP -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <span class="eyebrow">About this library</span>
+    <h2>Built for your group, by your group.</h2>
+    <p>This is the private resource hub for Caroline's <strong>1× Moms · Session 1</strong> cohort of Sleepy Planet Parenting. Everything here was curated by Jill, Jen, and the Sleepy Planet team for moms of babies roughly 3–8 months. As the cohort moves through new sessions, new resources land here.</p>
+    <p>Want the original Drive archive? <a id="drive-link" href="#" target="_blank" rel="noopener">Open the source folder →</a></p>
+  </div>
+</section>
+
+<!-- ============================================ FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-mark">
+      <span class="logo-mark">sleepy planet</span>
+      <span class="logo-sub">PARENTING</span>
+    </div>
+    <p class="footer-meta">Private group library · 1× Moms Session 1 · Last updated <span id="last-updated">—</span></p>
+    <p class="footer-meta">Resources © their respective authors. This library is not a Sleepy Planet Parenting product page — visit <a href="https://www.sleepyplanet.com" target="_blank" rel="noopener">sleepyplanet.com</a> for that.</p>
+  </div>
+</footer>
+
+<!-- ============================================ TEMPLATES -->
+<template id="card-tpl">
+  <article class="card">
+    <div class="card-top">
+      <span class="card-type"></span>
+      <span class="card-meta"></span>
+    </div>
+    <h4 class="card-title"></h4>
+    <p class="card-desc"></p>
+    <div class="card-tags"></div>
+    <div class="card-foot">
+      <a class="card-open" target="_blank" rel="noopener">Open</a>
+      <span class="card-age"></span>
+    </div>
+  </article>
+</template>
+
+<template id="result-tpl">
+  <li class="result">
+    <div class="result-pillar"></div>
+    <div class="result-body">
+      <h4 class="result-title"></h4>
+      <p class="result-desc"></p>
+      <div class="result-foot">
+        <a class="result-open" target="_blank" rel="noopener">Open →</a>
+        <span class="result-meta"></span>
+      </div>
+    </div>
+  </li>
+</template>
+
+<!-- ============================================ JS -->
+<script src="assets/data/resources.js"></script>
+<script src="assets/js/fuse.min.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
